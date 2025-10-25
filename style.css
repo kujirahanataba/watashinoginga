@@ -1,0 +1,101 @@
+body {
+ font-family: "Helvetica Neue", Arial, sans-serif;
+ background-color: #0b0c10;
+ color: #fff;
+ text-align: center;
+ margin: 0;
+ padding: 40px;
+}
+
+.container {
+ max-width: 600px;
+ margin: auto;
+}
+
+.cover {
+ width: 100%;
+ border-radius: 10px;
+ box-shadow: 0 0 20px rgba(255,255,255,0.2);
+}
+
+h1 {
+ font-size: 2em;
+ margin-top: 20px;
+}
+
+p {
+ font-size: 1em;
+ color: #aaa;
+}
+
+.tracklist {
+ margin-top: 30px;
+ text-align: left;
+}
+
+.tracklist h3 {
+ margin: 20px 0 5px;
+ font-weight: normal;
+}
+
+audio {
+ width: 100%;
+ outline: none;
+ margin-bottom: 10px;
+}
+/* =========================
+   📱 スマホ表示対応（レスポンシブ）
+   ========================= */
+@media screen and (max-width: 768px) {
+
+  body {
+    margin: 0;
+    padding: 0;
+    font-size: 16px;
+    line-height: 1.6;
+    text-align: center;
+  }
+
+  /* 全体の余白をスマホ用に調整 */
+  .container {
+    width: 90%;
+    margin: 0 auto;
+  }
+
+  /* ジャケット画像を画面幅に合わせる */
+  img, .album-cover {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+  }
+
+  /* 曲リストのボタンやテキスト */
+  .tracklist button,
+  .tracklist audio {
+    width: 100%;
+    max-width: 100%;
+    margin: 8px 0;
+  }
+
+  /* タイトルやテキスト中央寄せ */
+  h1, h2, h3, p {
+    text-align: center;
+  }
+
+  /* 再生バーなどの要素を整える */
+  audio {
+    width: 100%;
+  }
+
+  /* 余白が多いとき用の軽い調整 */
+  section {
+    padding: 10px 0;
+  }
+
+  /* ナビゲーションなどを中央配置 */
+  nav {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+}
